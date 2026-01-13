@@ -27,7 +27,16 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <h1 className="text-bold text-center text-fuchsia-500">
+          {" "}
+          Welcome To My World{" "}
+        </h1>
         {children}
+        <hr className="my-10" />
+        <h5 className="text-center text-bold text-fuchsia-500">
+          {" "}
+          Created by Chatchai Chaisan{" "}
+        </h5>
       </body>
     </html>
   );
